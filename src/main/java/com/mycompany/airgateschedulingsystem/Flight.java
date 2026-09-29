@@ -109,7 +109,7 @@ public class Flight {
         return ((double) bookedPassangers / passangerCapacity) * 100;
     }
 
-    public void displayDitails() {
+    public void displayDetails() {
         System.out.println("Flight ID: " + flightId);
         System.out.println("Airline: " + airlineName);
         System.out.println("Destination: " + destination);
