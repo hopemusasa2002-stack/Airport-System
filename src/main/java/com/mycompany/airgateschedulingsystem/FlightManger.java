@@ -29,7 +29,7 @@ public class FlightManger {
             System.out.println("This flight ID already exits.");
             return false;
         }
-        if (flight.getPassangerCapacity() < 0 || flight.getBookedPassangers() < 0 || flight.getBookedPassangers() < flight.getPassangerCapacity()) {
+        if (flight.getPassangerCapacity() < 0 || flight.getBookedPassangers() < 0 || flight.getBookedPassangers() > flight.getPassangerCapacity()) {
             System.out.println("Invaid passanger number.");
             return false;
         }

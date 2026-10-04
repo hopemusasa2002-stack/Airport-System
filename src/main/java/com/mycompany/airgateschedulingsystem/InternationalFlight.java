@@ -19,7 +19,7 @@ public class InternationalFlight extends Flight {
 
 //super() calls the constructor of the parent class Flight class.
         //It sends the common flight information to flight.
-        super(flightId, airlineName, dTime, passengerCapacity, bookedPassangers, flightCat, flightStat);
+        super(flightId, airlineName,dTime, passengerCapacity, bookedPassangers, flightCat, flightStat);
 
         //These valies are specific to the InternationalFlight class.
         this.departTerm = departTerm;

@@ -80,7 +80,7 @@ public class AirportReports {
             }
 
             if (highestLoadFlight == null || registeredFlights[i].getPassangerLoadPercent() > highestLoadFlight.getPassangerLoadPercent()) {
-                
+
                 highestLoadFlight = registeredFlights[i];
             }
         }
@@ -192,13 +192,13 @@ public class AirportReports {
 
         Flight[] registeredFlights = flightManger.getAllFlights();
 
-        Arrays.sort(registeredFlights,Comparator.comparing(Flight::getFlightId, String.CASE_INSENSITIVE_ORDER));
+        Arrays.sort(registeredFlights, Comparator.comparing(Flight::getFlightId, String.CASE_INSENSITIVE_ORDER));
 
         System.out.println("Flights sorted by Flight ID:");
 
         for (int i = 0; i < registeredFlights.length; i++) {
             registeredFlights[i].displayDetails();
-            System.out.println("--------------------");
+            System.out.println("-------------------------------------------");
         }
     }
 
@@ -215,7 +215,7 @@ public class AirportReports {
 
         for (int i = 0; i < registeredFlights.length; i++) {
             registeredFlights[i].displayDetails();
-            System.out.println("--------------------");
+            System.out.println("-------------------------------------------");
         }
     }
 }
