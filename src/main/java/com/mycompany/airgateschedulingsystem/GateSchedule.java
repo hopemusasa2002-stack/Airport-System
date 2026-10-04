@@ -166,4 +166,9 @@ public class GateSchedule {
 
         }
     }
+
+    //This method will be reponsible for returning the schedule for the reports class.
+    public Flight[][] getSchedule() {
+        return schedule;
+    }
 }

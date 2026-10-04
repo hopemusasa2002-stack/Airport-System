@@ -120,4 +120,14 @@ public class FlightManger {
             flights[i].displayDetails();
         }
     }
+
+    //This method will return register flights.
+    public Flight[] getAllFlights() {
+        Flight[] registeredFlights = new Flight[numOfFlights];
+        for (int i = 0; i < numOfFlights; i++) {
+            registeredFlights[i] = flights[i];
+
+        }
+        return registeredFlights;
+    }
 }
