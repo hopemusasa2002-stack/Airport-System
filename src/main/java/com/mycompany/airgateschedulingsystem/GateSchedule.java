@@ -157,7 +157,7 @@ public class GateSchedule {
             //Loops through  every Time slot.
             for (int j = 0; j < numSlots; j++) {
                 //if the postion is null that means that it is occupied.
-                if (schedule[i][j] == null) {
+                if (schedule[i][j] != null) {
                     System.out.println("Gate " + (i + 1) + "- Time Slot " + (j + 1) + "- Flight: " + schedule[i][j].getFlightId());
 
                 }

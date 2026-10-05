@@ -14,12 +14,12 @@ public class InternationalFlight extends Flight {
     //Constructor
     //This construtor creates an InternationalFlight object.
     //as well as the addituonal international flight information.
-    public InternationalFlight(String flightId, String airlineName, String dTime, int passengerCapacity, int bookedPassangers,
+    public InternationalFlight(String flightId, String airlineName, String destination,String dTime, int passengerCapacity, int bookedPassangers,
             FlightCategory flightCat, FlightStatus flightStat, String departTerm, String boardGate, boolean customsClearReq) {
 
 //super() calls the constructor of the parent class Flight class.
         //It sends the common flight information to flight.
-        super(flightId, airlineName,dTime, passengerCapacity, bookedPassangers, flightCat, flightStat);
+        super(flightId, airlineName, destination,dTime, passengerCapacity, bookedPassangers, flightCat, flightStat);
 
         //These valies are specific to the InternationalFlight class.
         this.departTerm = departTerm;

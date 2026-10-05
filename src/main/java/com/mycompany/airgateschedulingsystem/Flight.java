@@ -23,7 +23,7 @@ public class Flight {
 //Those method is automatically callled when a new Flight object is created.
 //It recieves values for all the flight information and stores them in the object attributes.
     
-    public Flight(String flightId, String airlineName, String destination, int passangerCapacity, int bookedPassangers, FlightCategory flightCat, FlightStatus flightStat) {
+    public Flight(String flightId, String airlineName, String destination,String dTime,int passangerCapacity, int bookedPassangers, FlightCategory flightCat, FlightStatus flightStat) {
 
         //"this" refers to the current flight object.
         //The value stored in the parameter is stored in the attributes.
@@ -37,6 +37,7 @@ public class Flight {
         this.flightStat = flightStat;
 
     }
+
 //The getter will retrive/read the value of a private attribute, whereas the setter changes the value of each private field. 
     public String getFlightId() {
         return flightId;

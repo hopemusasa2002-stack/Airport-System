@@ -42,6 +42,8 @@ public class AirGateSchedulingSystem {
                     String flightId = input.nextLine();
                     System.out.print("Enter Airline Name: ");
                     String airlineName = input.nextLine();
+                    System.out.print("Enter Destination: ");
+                    String destination = input.nextLine();
                     System.out.print("Enter Departure Time: ");
                     String dTime = input.nextLine();
                     System.out.print("Enter Passenger Capacity: ");
@@ -94,9 +96,9 @@ public class AirGateSchedulingSystem {
                         System.out.print("Is Customs Clearance Required?\n(Yes/No): ");
                         String customsAnswer = input.nextLine();
                         boolean customsClearReq = customsAnswer.equalsIgnoreCase("Yes");
-                        newFlight = new InternationalFlight(flightId, airlineName, dTime, passengerCapacity, bookedPassengers, flightCategory, flightStatus, departTerm, boardGate, customsClearReq);
+                        newFlight = new InternationalFlight(flightId, airlineName, destination ,dTime, passengerCapacity, bookedPassengers, flightCategory, flightStatus, departTerm, boardGate, customsClearReq);
                     } else {
-                        newFlight = new Flight(flightId, airlineName, dTime, passengerCapacity, bookedPassengers, flightCategory, flightStatus);
+                        newFlight = new Flight(flightId, airlineName, destination, dTime, passengerCapacity, bookedPassengers, flightCategory, flightStatus);
                     }
                     flightManger.registerFlight(newFlight);
                     break;
@@ -124,6 +126,8 @@ public class AirGateSchedulingSystem {
                     } else {
                         System.out.print("Enter Airline Name: ");
                         String updatedAirline = input.nextLine();
+                        System.out.print("Enter Destination: ");
+                        String updatedDestination = input.nextLine();
                         System.out.print("Enter Departure Time: ");
                         String updatedTime = input.nextLine();
                         System.out.print("Enter Passenger Capacity: ");
@@ -132,7 +136,7 @@ public class AirGateSchedulingSystem {
                         int updatedBooked = input.nextInt();
                         input.nextLine();
                         // Keep the existing category and status.
-                        Flight updatedFlight = new Flight(updateId, updatedAirline, updatedTime, updatedCapacity,
+                        Flight updatedFlight = new Flight(updateId, updatedAirline,updatedDestination, updatedTime, updatedCapacity,
                                 updatedBooked, existingFlight.getFlightCat(), existingFlight.getFlightStat());
                         flightManger.updateFlightschedule(updateId, updatedFlight);
                     }
@@ -277,7 +281,7 @@ public class AirGateSchedulingSystem {
                 // The method to (EXIT) the application.
                 case 0:
                     System.out.println(
-                            "Exiting the system. \nGoodbye!😊"
+                            "Exiting the system. \nGoodbye!"
                     );
                     break;
                 default:
