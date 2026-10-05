@@ -92,19 +92,11 @@ public class AirGateSchedulingSystem {
                         System.out.print("Enter Boarding Gate: ");
                         String boardGate = input.nextLine();
                         System.out.print("Is Customs Clearance Required?\n(Yes/No): ");
-                        boolean customsClearReq = input.nextBoolean();
-                        input.nextLine();
+                        String customsAnswer = input.nextLine();
+                        boolean customsClearReq = customsAnswer.equalsIgnoreCase("Yes");
                         newFlight = new InternationalFlight(flightId, airlineName, dTime, passengerCapacity, bookedPassengers, flightCategory, flightStatus, departTerm, boardGate, customsClearReq);
                     } else {
-                        newFlight = new Flight(
-                                flightId,
-                                airlineName,
-                                dTime,
-                                passengerCapacity,
-                                bookedPassengers,
-                                flightCategory,
-                                flightStatus
-                        );
+                        newFlight = new Flight(flightId, airlineName, dTime, passengerCapacity, bookedPassengers, flightCategory, flightStatus);
                     }
                     flightManger.registerFlight(newFlight);
                     break;
